@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    font-style:   Inika;
+}
+
+body {
+    background: #fff;
+}
+
+/* ===== TOP HEADER ===== */
+.top-header {
+    width: 100%;
+    background: #d9a3e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 100px;
+}
+
+.search-box {
+    width: 45%;
+    position: relative;
+}
+.search-box input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.search-box i {
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.right-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 22px;
+}
+.right-icons i {
+    cursor: pointer;
+}
+
+.register-btn {
+    background: #1eca5f;
+    border: none;
+    padding: 12px 25px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #d9a3e8;
+    padding: 10px 0;
+    text-align: center;
+}
+.navbar ul {
+    list-style: none;
+}
+.navbar ul li {
+    display: inline-block;
+    margin: 0 25px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #222;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 0px;
+    height: 4px;
+    background: black;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.navbar ul li a:hover::after {
+    width: 100px;   /* adjust width same as screenshot */
+}
+
+/* active menu underline */
+.navbar ul li  a.active::after {
+    width: 100px;
+}
+
+/* --- Main Headings --- */
+        .title{
+            text-align:center;
+            font-size:40px;
+            font-family:"Playfair Display", serif;
+            font-weight:700;
+            margin-top:40px;
+        }
+
+        .subtitle{
+            text-align:center;
+            font-size:32px;
+            font-family:"Playfair Display", serif;
+            margin-top:10px;
+            margin-bottom:60px;
+            font-weight:600;
+        }
+
+        /* --- Purple Card Section --- */
+        .service-box{
+            width:80%;
+            margin:auto;
+            background:#d9a7f7;
+            padding:40px 50px;
+            border-radius:25px;
+            display:flex;
+            align-items:flex-start;
+            gap:40px;
+        }
+
+        .service-box img{
+            width:250px;
+        }
+
+        .content h2{
+            font-size:30px;
+            font-family:"Playfair Display", serif;
+            margin:0 0 20px 0;
+        }
+
+        .content ol{
+            margin:0;
+            padding-left:22px;
+            font-size:20px;
+            line-height:1.6;
+        }
+
+        /* --- Responsive --- */
+        @media(max-width:768px){
+            .service-box{
+                flex-direction:column;
+                text-align:center;
+            }
+            .service-box img{
+                margin:auto;
+            }
+            .content ol{
+                text-align:left;
+            }
+        }
+
+        /* Generic Card Style */
+        .card{
+            width:80%;
+            margin:40px auto;
+            padding:40px 50px;
+            display:flex;
+            align-items:center;
+            gap:40px;
+            border-radius:22px;
+            box-shadow:0px 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .card img{
+            width:260px;
+            height:auto;
+        }
+
+        .card-title{
+            font-family:"Playfair Display",serif;
+            font-size:30px;
+            font-weight:700;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            font-size:20px;
+            line-height:1.7;
+            margin:0;
+        }
+
+        .card ol{
+            font-size:20px;
+            line-height:1.7;
+            padding-left:20px;
+            margin:0;
+        }
+
+
+         /* Colors according to screenshot */
+        .orange{
+            background:#f6a24a;
+        }
+        .teal{
+            background:#67b5ad;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .card{
+                flex-direction:column;
+                text-align:center;
+            }
+            .card ol{
+                text-align:left;
+            }
+        }
+
+        .support-card{
+            width:80%;
+            margin:50px auto;
+            padding:40px 50px;
+            background:#e8a8a8;
+            border-radius:22px;
+            box-shadow:0px 6px 12px rgba(0,0,0,0.18);
+            display:flex;
+            align-items:center;
+            gap:40px;
+        }
+
+        .support-card img{
+            width:260px;
+            height:auto;
+            border-radius:50%;
+        }
+
+        .support-card h2{
+            font-family:"Playfair Display", serif;
+            font-size:30px;
+            font-weight:700;
+            margin:0 0 15px 0;
+        }
+
+        .support-card p{
+            font-size:20px;
+            line-height:1.7;
+            margin:0;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .support-card{
+                flex-direction:column;
+                text-align:center;
+            }
+            .support-card p{
+                text-align:left;
+            }
+        }
+
+        
+.footer {
+  background: #e4ff55;
+  padding: 60px 50px 30px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-logo img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-column a,
+.footer-column p {
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.footer-column a:hover {
+  opacity: 1;
+  margin-left: 4px;
+  transition: 0.3s;
+}
+
+.footer-social {
+  text-align: end;
+  padding-top: 10px;
+}
+
+.footer-social i {
+  font-size: 28px;
+  margin: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social i:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+}
+
+</style>
+</head>
+<body>
+     <!-- TOP HEADER -->
+    <header class="top-header">
+        <div class="logo">
+            <img src="logo.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <i class="fa fa-search"></i>
+        </div>
+
+        <!-- Right Icons -->
+        <div class="right-icons">
+            <i class="fa fa-shopping-cart"></i>
+            <i class="fa fa-bell"></i>
+            <button class="register-btn">Register</button>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a  class="active" href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+        </ul>
+    </nav>
+
+    
+    <!-- Top Title -->
+    <h1 class="title">Service</h1>
+
+    <!-- Subtitle -->
+    <h2 class="subtitle">We Provide More Than High - Tech Product</h2>
+
+    <!-- Purple Card -->
+    <div class="service-box">
+        <img src="Ellipse 83.png" alt="green shield icon">
+
+        <div class="content">
+            <h2>Life Time Guarantee</h2>
+
+            <ol>
+                <li>Lifetime software security updates</li>
+                <li>Free repairs for manufacturing defects in electrical parts</li>
+                <li>Free technician visits for qualified issues</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- ORANGE CARD -->
+    <div class="card orange">
+        <img src="Ellipse 80.png" alt="coin icon"> <!-- Replace with your PNG -->
+
+        <div>
+            <h2 class="card-title">Good Price</h2>
+            <p>
+                Looking for the best deals on the gadgets and appliances you rely on every day? 
+                We’ve got you covered with high-performance tech at budget-friendly prices!
+            </p>
+        </div>
+    </div>
+
+
+    <!-- GREEN/TEAL CARD -->
+    <div class="card teal">
+        <img src="Ellipse 81.png" alt="laptop icon"> <!-- Replace with your PNG -->
+
+        <div>
+            <h2 class="card-title">Free Software updates</h2>
+
+            <ol>
+                <li>Regular security patches, performance boosts & new features</li>
+                <li>Stay up-to-date with the latest AI cooling algorithms</li>
+                <li>Improved wash cycle optimization</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="support-card">
+        <!-- Replace this with your Figma Exported PNG -->
+        <img src="Ellipse 82.png" alt="Support System Icon">
+
+        <div>
+            <h2>24/7 Support System</h2>
+            <p>
+                we don’t just sell technology — we stand by it. <br><br>
+                Our Product Support System is designed to deliver seamless, long-term assistance 
+                across your entire smart home ecosystem.
+            </p>
+        </div>
+    </div>
+    <footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo + Company Name -->
+    <div class="footer-logo">
+      <img src="logo.png" alt="Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- Company -->
+    <div class="footer-column">
+      <h3>Company</h3>
+      <a href="#">About US</a>
+      <a href="#">Services</a>
+      <a href="#">Community</a>
+      <a href="#">Testimonial</a>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Webians</a>
+      <a href="#">Feedback</a>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column">
+      <h3>Links</h3>
+      <a href="#">Course</a>
+      <a href="#">Service</a>
+      <a href="#">All in one</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Contact US</h3>
+      <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+      <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+    </div>
+
+  </div>
+
+  <!-- Social Media Icons -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook"></i>
+  </div>
+</footer>
+
+<!-- FontAwesome Icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+     <style>
+        * {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    font-style:   Inika;
+}
+
+body {
+    background: #fff;
+}
+
+/* ===== TOP HEADER ===== */
+.top-header {
+    width: 100%;
+    background: #d9a3e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 100px;
+}
+
+.search-box {
+    width: 45%;
+    position: relative;
+}
+.search-box input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.search-box i {
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.right-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 22px;
+}
+.right-icons i {
+    cursor: pointer;
+}
+
+.register-btn {
+    background: #1eca5f;
+    border: none;
+    padding: 12px 25px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #d9a3e8;
+    padding: 10px 0;
+    text-align: center;
+}
+.navbar ul {
+    list-style: none;
+}
+.navbar ul li {
+    display: inline-block;
+    margin: 0 25px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #222;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 0px;
+    height: 4px;
+    background: black;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.navbar ul li a:hover::after {
+    width: 100px;   /* adjust width same as screenshot */
+}
+
+/* active menu underline */
+.navbar ul li  a.active::after {
+    width: 100px;
+}
+
+        body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    text-align: center;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    margin-top: 40px;
+    
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.card {
+    width: 280px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 330px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.card h2 {
+    font-size: 28px;
+    margin: 15px 0 5px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+}
+
+.stars {
+    font-size: 26px;
+    color: gold;
+    margin: 10px 0;
+}
+
+.buy-btn {
+    background: #15b300;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #0e8800;
+}
+
+
+.footer {
+  background: #e4ff55;
+  padding: 60px 50px 30px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-logo img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-column a,
+.footer-column p {
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.footer-column a:hover {
+  opacity: 1;
+  margin-left: 4px;
+  transition: 0.3s;
+}
+
+.footer-social {
+  text-align: end;
+  padding-top: 10px;
+}
+
+.footer-social i {
+  font-size: 28px;
+  margin: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social i:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+}
+
+     </style>
+</head>
+<body>
+    <!-- TOP HEADER -->
+    <header class="top-header">
+        <div class="logo">
+            <img src="logo.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <i class="fa fa-search"></i>
+        </div>
+
+        <!-- Right Icons -->
+        <div class="right-icons">
+            <i class="fa fa-shopping-cart"></i>
+            <i class="fa fa-bell"></i>
+            <button class="register-btn">Register</button>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a class="active" href="product.html">Product</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+        </ul>
+    </nav>
+     <h1 class="title">Categories</h1>
+
+    <section class="card-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="mobile.jpg" alt="Mobile">
+            <h2>Mobile</h2>
+            <p class="price">$ 35000</p>
+
+            <div class="stars">
+                ★★★★☆
+            </div>
+
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="laptop.jpg" alt="Laptop">
+            <h2>Laptop</h2>
+            <p class="price">$ 35000</p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="tab.jpg" alt="Tablet">
+            <h2>Tablet</h2>
+            <p class="price">$ 35000</p>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <button class="buy-btn">Buy Now</button>
+        </div>
+
+    </section>
+<section class="card-container">
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="head.jpg" alt="Headphones">
+        <h2>Headphones</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <img src="washing.jpg" alt="Refrigerator">
+        <h2>Refrigerator</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+        <img src="wash.jpg" alt="Washing Machine">
+        <h2>Washing Machine</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+</section>
+
+<section class="card-container">
+
+    <!-- Card 7 -->
+    <div class="card">
+        <img src="watch.jpg" alt="Watch">
+        <h2>Watch</h2>
+        <p class="price">$ 2000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="card">
+        <img src="play.jpg" alt="Game Controller">
+        <h2>Game Mauves</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="card">
+        <img src="vaccum.jpg" alt="Vacuum Cleaner">
+        <h2>R Vacuum Cleaner</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+</section>
+<section class="card-container">
+
+    <!-- Card 10 -->
+    <div class="card">
+        <img src="Rectangle 205.png" alt="Microwaves">
+        <h2>Microwaves</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <!-- Card 11 -->
+    <div class="card">
+        <img src="Rectangle 206.png" alt="Coffee Maker">
+        <h2>Coffee Maker</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <!-- Card 12 -->
+    <div class="card">
+        <img src="Rectangle 207.png" alt="Dishwasher">
+        <h2>Dishwasher</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+</section>
+<section class="card-container">
+<div class="card">
+        <img src="Rectangle 208.png" alt="cool">
+        <h2>Cool Ac</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+
+    <div class="card">
+        <img src="Rectangle 209.png" alt="speaker">
+        <h2>Big Bluetooth Speaker</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+   
+    <div class="card">
+        <img src="Rectangle 210.png" alt="power">
+        <h2>Power Bank</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+</section>
+
+<section class="card-container">
+<div class="card">
+        <img src="Rectangle 211.png" alt="buds">
+        <h2>Air Buds</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+
+    <div class="card">
+        <img src="Rectangle 200.png" alt="speaker">
+        <h2>CCTV Camera</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★☆
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+   
+    <div class="card">
+        <img src="Rectangle 212.png" alt="power">
+        <h2>Monitor</h2>
+        <p class="price">$ 35000</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+
+        <button class="buy-btn">Buy Now</button>
+    </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo + Company Name -->
+    <div class="footer-logo">
+      <img src="logo.png" alt="Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- Company -->
+    <div class="footer-column">
+      <h3>Company</h3>
+      <a href="#">About US</a>
+      <a href="#">Services</a>
+      <a href="#">Community</a>
+      <a href="#">Testimonial</a>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Webians</a>
+      <a href="#">Feedback</a>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column">
+      <h3>Links</h3>
+      <a href="#">Course</a>
+      <a href="#">Service</a>
+      <a href="#">All in one</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Contact US</h3>
+      <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+      <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+    </div>
+
+  </div>
+
+  <!-- Social Media Icons -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook"></i>
+  </div>
+</footer>
+
+<!-- FontAwesome Icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

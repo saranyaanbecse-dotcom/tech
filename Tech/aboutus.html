@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <style>
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    font-style:   Inika;
+}
+
+body {
+    background: #fff;
+}
+
+/* ===== TOP HEADER ===== */
+.top-header {
+    width: 100%;
+    background: #d9a3e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 100px;
+}
+
+.search-box {
+    width: 45%;
+    position: relative;
+}
+.search-box input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.search-box i {
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.right-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 22px;
+}
+.right-icons i {
+    cursor: pointer;
+}
+
+.register-btn {
+    background: #1eca5f;
+    border: none;
+    padding: 12px 25px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #d9a3e8;
+    padding: 10px 0;
+    text-align: center;
+}
+.navbar ul {
+    list-style: none;
+}
+.navbar ul li {
+    display: inline-block;
+    margin: 0 25px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #222;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 0px;
+    height: 4px;
+    background: black;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.navbar ul li a:hover::after {
+    width: 100px;   /* adjust width same as screenshot */
+}
+
+/* active menu underline */
+.navbar ul li  a.active::after {
+    width: 100px;
+}
+.testimonial-section {
+    padding: 70px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.testimonial-box {
+    width: 90%;
+    background: #d58aed;      /* purple background */
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.testimonial-image img {
+    width: 350px;
+    height: auto;
+    border-radius: 20px;      /* rounded corners */
+    object-fit: cover;
+}
+
+.testimonial-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #222;
+    max-width: 700px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .testimonial-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .testimonial-image img {
+        width: 280px;
+    }
+}
+
+
+.testimonial-section {
+    padding: 70px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.testimonial-box {
+    width: 90%;
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Background color for this specific card */
+.peach-bg {
+    background: #f7b977;   /* match your screenshot peach/orange */
+}
+
+.testimonial-image img {
+    width: 350px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.testimonial-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #222;
+    max-width: 700px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .testimonial-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .testimonial-image img {
+        width: 280px;
+    }
+}
+
+
+.testimonial-section {
+    padding: 70px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.testimonial-box {
+    width: 90%;
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Background color for this testimonial card */
+.yellow-bg {
+    background: #e6ff54;   /* light yellow like your screenshot */
+}
+
+.testimonial-image img {
+    width: 350px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.testimonial-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #222;
+    max-width: 700px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 900px) {
+    .testimonial-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .testimonial-image img {
+        width: 280px;
+    }
+}
+.footer {
+  background: #e4ff55;
+  padding: 60px 50px 30px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-logo img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-column a,
+.footer-column p {
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.footer-column a:hover {
+  opacity: 1;
+  margin-left: 4px;
+  transition: 0.3s;
+}
+
+.footer-social {
+  text-align: end;
+  padding-top: 10px;
+}
+
+.footer-social i {
+  font-size: 28px;
+  margin: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social i:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+}
+
+
+     </style>
+</head>
+<body>
+    <!-- TOP HEADER -->
+    <header class="top-header">
+        <div class="logo">
+            <img src="logo.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <i class="fa fa-search"></i>
+        </div>
+
+        <!-- Right Icons -->
+        <div class="right-icons">
+            <i class="fa fa-shopping-cart"></i>
+            <i class="fa fa-bell"></i>
+            <button class="register-btn">Register</button>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a class="active" href="aboutus.html">About Us</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+        </ul>
+    </nav>
+ <section class="testimonial-section">
+    <div class="testimonial-box">
+
+        <div class="testimonial-image">
+            <img src="image.jpg" alt="person">
+        </div>
+
+        <div class="testimonial-content">
+            <h2>Amanda Faulkner (New Zealand)</h2>
+
+            <p>
+                “My Apple Watch kept sending alerts that my resting heart rate was way higher than normal…
+                I eventually decided to see my GP. That decision probably saved my life—it led to a diagnosis
+                of acute myeloid leukemia.”
+            </p>
+        </div>
+
+    </div>
+</section>
+<section class="testimonial-section">
+    <div class="testimonial-box peach-bg">
+
+        <div class="testimonial-image">
+            <img src="image2.jpg" alt="Sneha Saha">
+        </div>
+
+        <div class="testimonial-content">
+            <h2>Sneha Saha (Delhi, India)</h2>
+
+            <p>
+                “If the Apple Watch had not alerted me of the serious condition around midnight, 
+                I would have lost my life.” Her atrial fibrillation—heart rate exceeding 230bpm—
+                was detected during a potentially fatal episode prompting emergency care.
+            </p>
+        </div>
+
+    </div>
+</section>
+<section class="testimonial-section">
+    <div class="testimonial-box yellow-bg">
+
+        <div class="testimonial-image">
+            <img src="image1.jpg" alt="Frank Haggerty">
+        </div>
+
+        <div class="testimonial-content">
+            <h2>Frank Haggerty (New Jersey, USA)</h2>
+
+            <p>
+                “Quite frankly, had I not had the watch on, I wouldn’t be sitting here today. 
+                It's my best friend,” His Apple Watch detected a resting heart rate of just 30bpm, 
+                leading to a pacemaker implant for complete heart block.
+            </p>
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo + Company Name -->
+    <div class="footer-logo">
+      <img src="logo.png" alt="Logo">
+      <h2>Tech Company</h2>
+    </div>
+
+    <!-- Company -->
+    <div class="footer-column">
+      <h3>Company</h3>
+      <a href="#">About US</a>
+      <a href="#">Services</a>
+      <a href="#">Community</a>
+      <a href="#">Testimonial</a>
+    </div>
+
+    <!-- Support -->
+    <div class="footer-column">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Webians</a>
+      <a href="#">Feedback</a>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column">
+      <h3>Links</h3>
+      <a href="#">Course</a>
+      <a href="#">Service</a>
+      <a href="#">All in one</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Contact US</h3>
+      <p><i class="fa-solid fa-phone"></i> +917789879034</p>
+      <p><i class="fa-solid fa-envelope"></i> nazer2000@gmail</p>
+    </div>
+
+  </div>
+
+  <!-- Social Media Icons -->
+  <div class="footer-social">
+    <i class="fa-brands fa-google"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-facebook"></i>
+  </div>
+</footer>
+
+<!-- FontAwesome Icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+</html>

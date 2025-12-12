@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <style>
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    font-style:   Inika;
+}
+
+body {
+    background: #fff;
+}
+
+/* ===== TOP HEADER ===== */
+.top-header {
+    width: 100%;
+    background: #d9a3e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 100px;
+}
+
+.search-box {
+    width: 45%;
+    position: relative;
+}
+.search-box input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.search-box i {
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.right-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 22px;
+}
+.right-icons i {
+    cursor: pointer;
+}
+
+.register-btn {
+    background: #1eca5f;
+    border: none;
+    padding: 12px 25px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #d9a3e8;
+    padding: 10px 0;
+    text-align: center;
+}
+.navbar ul {
+    list-style: none;
+}
+.navbar ul li {
+    display: inline-block;
+    margin: 0 25px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #222;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 0px;
+    height: 4px;
+    background: black;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.navbar ul li a:hover::after {
+    width: 100px;   /* adjust width same as screenshot */
+}
+
+/* active menu underline */
+.navbar ul li  a.active::after {
+    width: 100px;
+}
+
+.contact-section {
+    width: 85%;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.contact-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.left-boxes, .right-boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-box {
+    width: 300px;
+    background: #d3d3d3;
+    padding: 18px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.big-box {
+    height: 120px;
+}
+
+.support-title {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.support-title h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.support-title .line {
+    width: 120px;
+    height: 2px;
+    background: black;
+    margin: 0 auto;
+}
+
+.social-icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icons img {
+    width: 40px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+<body>
+     <!-- TOP HEADER -->
+    <header class="top-header">
+        <div class="logo">
+            <img src="logo.png" alt="logo">
+            <h2>Tech Company</h2>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" placeholder="Search For">
+            <i class="fa fa-search"></i>
+        </div>
+
+        <!-- Right Icons -->
+        <div class="right-icons">
+            <i class="fa fa-shopping-cart"></i>
+            <i class="fa fa-bell"></i>
+            <button class="register-btn">Register</button>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-section">
+
+    <h2 class="contact-title">Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="left-boxes">
+            <div class="contact-box"></div>
+            <div class="contact-box"></div>
+            <div class="contact-box big-box"></div>
+        </div>
+
+        <div class="right-boxes">
+            <div class="contact-box"></div>
+            <div class="contact-box"></div>
+        </div>
+
+    </div>
+
+    <div class="support-title">
+        <h3>Medio Support</h3>
+        <div class="line"></div>
+    </div>
+
+    <div class="social-icons">
+        <img src="whatsapp.jpg" alt="WhatsApp">
+        <img src="twitter.jpg" alt="Twitter">
+        <img src="youtube.png" alt="YouTube">
+    </div>
+
+</section>
+
+</body>
+</html>
